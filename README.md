@@ -197,6 +197,8 @@ my-theme.zip
 - 邮箱：[support@huohuastudio.com](mailto:support@huohuastudio.com)
 - QQ 群：[点击加入](https://qm.qq.com/q/twNnYXDBmw)
 
-## License
+## 许可协议
 
-Copyright &copy; [Spark Studio](https://novaix.cc). All rights reserved.
+本软件依据[《Novaix 软件许可协议》](https://huohuastudio.com/products/novaix/license)授权使用。
+
+Copyright &copy; 合肥市蜀山区火花网络科技工作室（Spark Studio）。保留所有权利。
